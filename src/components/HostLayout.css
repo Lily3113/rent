@@ -1,0 +1,17 @@
+.host-nav {
+  display: flex;
+  margin-bottom: 2rem;
+  padding: 2rem;
+}
+
+.host-nav a {
+  margin-right: 1.5rem;
+  text-decoration: none;
+  color: #555;
+  font-weight: bold;
+}
+
+.host-nav a.active {
+  text-decoration: underline;
+  color: #000;
+}
